@@ -1,0 +1,24 @@
+application:
+  version: 1.0.0
+  env: dev
+
+quarkus:
+  devservices:
+    enabled: false
+  datasource:
+    db-kind: mysql
+    username: root
+    password: root
+    jdbc:
+      url: jdbc:mysql://localhost:3306/reserva
+  hibernate-orm:
+    database:
+      generation: update
+    schema-management:
+      strategy: none
+    log:
+      sql: true
+      bind-parameters: true
+      category:
+        "org.hibernate.SQL":
+          level: debug
